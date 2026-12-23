@@ -1,6 +1,8 @@
 # Christmas Theme for Home Assistant
 
 A round, dark Christmas theme with twinkling lights, Christmas balls, stars and a snowy forest.
+The sidebar has its own string of lights, a snowman, trees and presents.
+Santa flies across the night sky in his red sleigh, pulled by eight reindeer, while the snow falls.
 All artwork is inside the theme file, so it needs no extra files or cards.
 
 ![The theme on a desktop dashboard](images/desktop.png)
@@ -34,4 +36,5 @@ frontend:
 ## Good to know
 
 - The theme is always dark.
+- If animations are turned off on your device, Santa, the snow and the lights stand still.
 - A dashboard view with its own background picture replaces the garland and the forest on that view.
